@@ -9,8 +9,6 @@
 Building my foundations in robotics through simulation, software and hands-on engineering projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-sakshiingale1707-181717?style=flat-square&logo=github)](https://github.com/sakshiingale1707)
-[![Focus](https://img.shields.io/badge/Focus-Robotics%20%26%20Automation-1677c8?style=flat-square)](#)
-[![Location](https://img.shields.io/badge/Location-Pune%2C%20India-2d8a65?style=flat-square)](#)
 
 </div>
 
