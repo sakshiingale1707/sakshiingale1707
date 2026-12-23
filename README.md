@@ -21,19 +21,19 @@ Building my foundations in robotics through simulation, software and hands-on en
 - 🎓 B.Tech student in **Robotics & Automation Engineering** at AISSMS College of Engineering, Pune.
 - 🦾 Interested in **robotics software, autonomous systems, robotic manipulation and mobile robotics**.
 - 🛠️ I learn by building, simulating, testing and improving engineering projects.
-- 🌱 Currently strengthening my foundations in **Python, C++, ROS 2 and robotics simulation**.
+- 🌱 Currently strengthening my foundations in **Python, ROS 2 and robotics simulation**.
 
 ## 🧰 Technical Toolkit
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/RViz-22314E?style=for-the-badge" alt="RViz"/>
+  <img src="https://img.shields.io/badge/MoveIt_2-4B6CB7?style=for-the-badge" alt="MoveIt 2"/>
+  <img src="https://img.shields.io/badge/SLAM-008B8B?style=for-the-badge" alt="SLAM"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
   <img src="https://img.shields.io/badge/Gazebo-7A4C9F?style=for-the-badge" alt="Gazebo"/>
   <img src="https://img.shields.io/badge/Webots-00A6A6?style=for-the-badge" alt="Webots"/>
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
@@ -61,8 +61,6 @@ Building my foundations in robotics through simulation, software and hands-on en
 ## 📫 Connect
 
 - **GitHub:** [@sakshiingale1707](https://github.com/sakshiingale1707)
-- **LinkedIn:** Add your actual LinkedIn profile URL here.
-- **Email:** Add your preferred professional email address here.
 
 ---
 
