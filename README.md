@@ -27,12 +27,17 @@ Building my foundations in robotics through simulation, software and hands-on en
 
 <div align="center">
 
-| **Programming** | **Robotics Middleware & Tools** | **Simulation** |
-|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=python&theme=dark" width="56" alt="Python"/><br/>Python | <img src="https://cdn.simpleicons.org/ros/22314E" width="56" height="56" alt="ROS 2"/><br/>ROS 2 | <img src="https://cdn.simpleicons.org/gazebo/5A4585" width="56" height="56" alt="Gazebo"/><br/>Gazebo |
-| <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="56" alt="Linux"/><br/>Linux | <img src="https://cdn.simpleicons.org/rviz/58A6FF" width="56" height="56" alt="RViz"/><br/>RViz | <img src="https://cdn.simpleicons.org/webots/00A6A6" width="56" height="56" alt="Webots"/><br/>Webots |
-| <img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" alt="Git"/><br/>Git | <img src="https://cdn.simpleicons.org/moveit/58A6FF" width="56" height="56" alt="MoveIt 2"/><br/>MoveIt 2 | <img src="https://cdn.simpleicons.org/arduino/00979D" width="56" height="56" alt="Arduino"/><br/>Arduino |
-| <img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" alt="GitHub"/><br/>GitHub | <div style="font-size:38px">🗺️</div><br/>SLAM |  |
+<img src="https://skillicons.dev/icons?i=python,linux,git,github&theme=dark" alt="Python, Linux, Git and GitHub" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+<img src="https://img.shields.io/badge/RViz-1E6FEB?style=for-the-badge&logo=ros&logoColor=white" alt="RViz" />
+<img src="https://img.shields.io/badge/MoveIt%202-6C63FF?style=for-the-badge&logo=ros&logoColor=white" alt="MoveIt 2" />
+<img src="https://img.shields.io/badge/Nav2-008F8C?style=for-the-badge&logo=ros&logoColor=white" alt="Nav2" />
+<img src="https://img.shields.io/badge/Gazebo-5A4585?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo" />
+<img src="https://img.shields.io/badge/Webots-00A6A6?style=for-the-badge&logo=webots&logoColor=white" alt="Webots" />
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
 
 </div>
 
