@@ -25,19 +25,16 @@ Building my foundations in robotics through simulation, software and hands-on en
 
 ## 🧰 Technical Toolkit
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
-  <img src="https://img.shields.io/badge/RViz-22314E?style=for-the-badge" alt="RViz"/>
-  <img src="https://img.shields.io/badge/MoveIt_2-4B6CB7?style=for-the-badge" alt="MoveIt 2"/>
-  <img src="https://img.shields.io/badge/SLAM-008B8B?style=for-the-badge" alt="SLAM"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Gazebo-7A4C9F?style=for-the-badge" alt="Gazebo"/>
-  <img src="https://img.shields.io/badge/Webots-00A6A6?style=for-the-badge" alt="Webots"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
-</p>
+<div align="center">
+
+| **Programming** | **Robotics Middleware & Tools** | **Simulation** |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=python&theme=dark" width="56" alt="Python"/><br/>Python | <img src="https://cdn.simpleicons.org/ros/22314E" width="56" height="56" alt="ROS 2"/><br/>ROS 2 | <img src="https://cdn.simpleicons.org/gazebo/5A4585" width="56" height="56" alt="Gazebo"/><br/>Gazebo |
+| <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="56" alt="Linux"/><br/>Linux | <img src="https://cdn.simpleicons.org/rviz/58A6FF" width="56" height="56" alt="RViz"/><br/>RViz | <img src="https://cdn.simpleicons.org/webots/00A6A6" width="56" height="56" alt="Webots"/><br/>Webots |
+| <img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" alt="Git"/><br/>Git | <img src="https://cdn.simpleicons.org/moveit/58A6FF" width="56" height="56" alt="MoveIt 2"/><br/>MoveIt 2 | <img src="https://cdn.simpleicons.org/arduino/00979D" width="56" height="56" alt="Arduino"/><br/>Arduino |
+| <img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" alt="GitHub"/><br/>GitHub | <div style="font-size:38px">🗺️</div><br/>SLAM |  |
+
+</div>
 
 ## 🚀 Featured Projects
 
